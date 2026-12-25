@@ -15,3 +15,8 @@ This is my first website project for DevOps practice.
 
 ## Created By
 DevOps Student
+## Latest Update
+
+- Practising Git and GitHub.
+- Learning Linux administration.
+- Working towards DevOps Engineer role.
