@@ -20,3 +20,23 @@ DevOps Student
 - Practising Git and GitHub.
 - Learning Linux administration.
 - Working towards DevOps Engineer role.
+# Company Website
+
+## Project Description
+A sample company website developed for DevOps practice.
+
+## Technologies Used
+- HTML
+- CSS
+- Linux
+- Git
+- GitHub
+
+## Project Files
+- index.html
+- login.html
+- footer.html
+- style.css
+
+## Purpose
+Learning Git, GitHub and DevOps workflows.
