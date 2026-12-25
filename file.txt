@@ -1,0 +1,10 @@
+## DevOps Learning
+
+Currently learning:
+- Linux
+- Git
+- GitHub
+- Docker
+- AWS
+
+Status: In Progress
